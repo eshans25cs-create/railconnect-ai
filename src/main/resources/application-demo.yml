@@ -1,0 +1,14 @@
+spring:
+  jpa:
+    show-sql: false
+
+railconnect:
+  mode: DEMO
+  demo:
+    seed-enabled: true
+    label: "DEMO MODE — Simulated Indian Railways Data & Sandbox Payments"
+
+logging:
+  level:
+    com.railconnectai: INFO
+    org.flywaydb: INFO

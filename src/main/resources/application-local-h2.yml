@@ -1,0 +1,8 @@
+# Optional fallback profile for running without a local MySQL instance.
+# Primary database remains MySQL 8 (default when running without 'local-h2').
+spring:
+  datasource:
+    url: jdbc:h2:mem:railconnect_local;MODE=MySQL;DATABASE_TO_LOWER=TRUE;DB_CLOSE_DELAY=-1
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
